@@ -137,7 +137,7 @@
     },
     {
       "name": "kienplayertv",
-      "version": "1.1.25",
+      "version": "1.2.2",
       "description": "",
       "category": "⚽ Thể thao",
       "packageName": "",
@@ -147,7 +147,7 @@
     },
     {
       "name": "luxubu",
-      "version": "1.0.6",
+      "version": "1.0.11",
       "description": "",
       "category": "⚽ Thể thao",
       "packageName": "",
@@ -414,6 +414,16 @@
       "icon": "icons/airreceiver.png",
       "apk": "https://github.com/huytran89/apk-store-v2/releases/latest/download/airreceiver.apk",
       "downloadKey": "airreceiver-apk"
+    },
+    {
+      "name": "bluetoothscanner",
+      "version": "2.0",
+      "description": "",
+      "category": "🛠️ Tiện ích",
+      "packageName": "",
+      "icon": "icons/bluetoothscanner.png",
+      "apk": "https://github.com/huytran89/apk-store-v2/releases/latest/download/bluetoothscanner.apk",
+      "downloadKey": "bluetoothscanner-apk"
     },
     {
       "name": "buttonmapper",
