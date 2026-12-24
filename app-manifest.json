@@ -176,6 +176,16 @@
       "downloadKey": "cobetv-apk"
     },
     {
+      "name": "daophim",
+      "version": "0.3.10",
+      "description": "",
+      "category": "🎬 Phim truyện",
+      "packageName": "",
+      "icon": "icons/daophim.jpg",
+      "apk": "https://github.com/huytran89/apk-store-v2/releases/latest/download/daophim.apk",
+      "downloadKey": "daophim-apk"
+    },
+    {
       "name": "hieugacinema",
       "version": "3.0.15",
       "description": "",
