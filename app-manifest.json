@@ -116,6 +116,16 @@
       "downloadKey": "vtvprime-apk"
     },
     {
+      "name": "xemkenh",
+      "version": "1.1.0",
+      "description": "",
+      "category": "📺 Truyền hình",
+      "packageName": "",
+      "icon": "icons/xemkenh.jpg",
+      "apk": "https://github.com/huytran89/apk-store-v2/releases/latest/download/xemkenh.apk",
+      "downloadKey": "xemkenh-apk"
+    },
+    {
       "name": "cricfy",
       "version": "6.8",
       "description": "",
@@ -404,6 +414,16 @@
       "icon": "icons/dlstore.jpg",
       "apk": "https://github.com/huytran89/apk-store-v2/releases/latest/download/dlstore.apk",
       "downloadKey": "dlstore-apk"
+    },
+    {
+      "name": "smarttvstore",
+      "version": "2.22.09",
+      "description": "",
+      "category": "🧩 Kho ứng dụng",
+      "packageName": "",
+      "icon": "",
+      "apk": "https://github.com/huytran89/apk-store-v2/releases/latest/download/smarttvstore.apk",
+      "downloadKey": "smarttvstore-apk"
     },
     {
       "name": "vmxstore",
