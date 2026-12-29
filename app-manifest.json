@@ -216,16 +216,6 @@
       "downloadKey": "nvcphim-apk"
     },
     {
-      "name": "phim4k",
-      "version": "2.7.1",
-      "description": "",
-      "category": "🎬 Phim truyện",
-      "packageName": "",
-      "icon": "icons/phim4k.jpg",
-      "apk": "https://github.com/huytran89/apk-store-v2/releases/latest/download/phim4k.apk",
-      "downloadKey": "phim4k-apk"
-    },
-    {
       "name": "rapphim",
       "version": "1.1.0",
       "description": "",
