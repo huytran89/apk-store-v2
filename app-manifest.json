@@ -406,6 +406,16 @@
       "downloadKey": "dlstore-apk"
     },
     {
+      "name": "htstore",
+      "version": "3.1.0",
+      "description": "",
+      "category": "🧩 Kho ứng dụng",
+      "packageName": "",
+      "icon": "icons/htstore.png",
+      "apk": "https://github.com/huytran89/apk-store-v2/releases/latest/download/htstore.apk",
+      "downloadKey": "htstore-apk"
+    },
+    {
       "name": "smarttvstore",
       "version": "2.22.09",
       "description": "",
@@ -414,16 +424,6 @@
       "icon": "icons/smarttvstore.jpg",
       "apk": "https://github.com/huytran89/apk-store-v2/releases/latest/download/smarttvstore.apk",
       "downloadKey": "smarttvstore-apk"
-    },
-    {
-      "name": "vmxstore",
-      "version": "1.4",
-      "description": "",
-      "category": "🧩 Kho ứng dụng",
-      "packageName": "",
-      "icon": "icons/vmxstore.jpg",
-      "apk": "https://github.com/huytran89/apk-store-v2/releases/latest/download/vmxstore.apk",
-      "downloadKey": "vmxstore-apk"
     },
     {
       "name": "acestream",
